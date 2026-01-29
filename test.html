@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Serenity Space</title>
+
+<style>
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: #f9f7f5;
+  color: #222;
+}
+
+
+header, footer {
+  background: linear-gradient(135deg, #7fbcd2, #a2d2ff, #cdb4db);
+  padding: 35px 20px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 44px;
+}
+
+nav {
+  margin-top: 18px;
+}
+
+nav button {
+  background: #ffd166;
+  border: none;
+  border-radius: 25px;
+  padding: 12px 22px;
+  margin: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+main {
+  padding: 60px 90px;
+}
+
+.page {
+  display: none;
+}
+
+.page.active {
+  display: flex;
+  gap: 60px;
+  align-items: center;
+}
+
+.text {
+  max-width: 650px;
+}
+
+.text h2 {
+  font-size: 38px;
+}
+
+.text p, .text li {
+  font-size: 19px;
+  line-height: 1.7;
+}
+
+.page img {
+  width: 380px;
+  border-radius: 28px;
+}
+
+footer {
+  font-size: 14px;
+}
+
+footer {
+  margin-bottom: 0;
+}
+
+.breathing-box {
+  margin-top: 35px;
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;
+  background: #caf0f8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  text-align: center;
+  animation: breathe 4s infinite;
+}
+
+@keyframes breathe {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.18); }
+  100% { transform: scale(1); }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Serenity Space</h1>
+  <nav>
+    
+    <button onclick="showPage('home')">About</button>
+    <button onclick="showPage('calm')">Calm Space</button>
+    <button onclick="showPage('tips')">Tips</button>
+    <button onclick="showPage('support')">Support</button>
+    <button onclick="showPage('contact')">Contact</button>
+  </nav>
+</header>
+
+<main>
+
+
+
+<section id="home" class="page">
+  <div class="text">
+    <h2>What is Serenity Space</h2>
+    <p>
+      Students face pressure from school, home, and expectations.
+      This website exists to help manage that stress.
+    </p>
+    <p>
+      Serenity Space is simple.
+      Slow down.
+      Regain balance.
+      Learn how to cope in healthy ways.
+
+      This is a completely anonymous website, no one tracks you, its just you and your screen.
+      Simply to help you deal with all your stress you got throughout the day. 
+      We all deal with something eventually, stress is normal, don't worry, you aren't weak feeling stressed.
+      Now its time to deal with it the right way. 
+    </p>
+  </div>
+  <img src=
+"serenityspace.jpg" alt="about">
+</section>
+
+<section id="calm" class="page active">
+  <div class="text">
+    <h2>You Are Safe Here</h2>
+    <p>
+      If you feel stressed right now, pause.
+      Nothing else matters for the next minute.
+    </p>
+    <p>
+      Stress comes from overload.
+      Too many thoughts.
+      Too much pressure.
+      This space helps your body slow down first.
+      The mind follows later.
+    </p>
+
+    <ul>
+      <li>Unclench your jaw</li>
+      <li>Drop your shoulders</li>
+      <li>Put both feet on the ground</li>
+      <li>Focus on breathing, not thinking</li>
+    </ul>
+
+    <div class="breathing-box">
+      Breathe in slowly<br>Hold<br>Breathe out
+    </div>
+
+    <p>
+      You do not need to solve everything now.
+      Calm comes before control.
+    </p>
+  </div>
+  <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773" alt="calm">
+</section>
+
+<section id="tips" class="page">
+  <div class="text">
+    <h2>Tips and Tricks</h2>
+    <ul>
+      <li>Break big tasks into small steps</li>
+      <li>Stop multitasking, it increases stress</li>
+      <li>Sleep is not optional, it is essential</li>
+      <li>Listen to calm music during breaks</li>
+      <li>Write worries down instead of holding them</li>
+    </ul>
+    <p>
+      Stress reduces when your routine is stable.
+      Small habits matter more than motivation.
+    </p>
+  </div>
+  <img src="calm.jpg" alt="tips">
+</section>
+
+<section id="support" class="page">
+  <div class="text">
+    <h2>Extra Support</h2>
+    <p>
+      Sometimes self help is not enough.
+      Reaching out is strength.
+    </p>
+    <ul>
+      <li><a href="https://www.childhelplineinternational.org" target="_blank">Child Helpline International</a></li>
+      <li><a href="https://www.youngminds.org.uk" target="_blank">Young Minds</a></li>
+      <li><a href="https://www.mind.org.uk" target="_blank">Mind Mental Health</a></li>
+    </ul>
+  </div>
+  <img src="https://images.unsplash.com/photo-1494173853739-c21f58b16055" alt="support">
+</section>
+
+<section id="source" class="page">
+  <div class="text">
+    <h2>Sources of Images</h2>
+    <p>
+      All the images used within the website are put down here below.
+    </p>
+    <ul>
+      <li><a href="https://unsplash.com/photos/focus-photography-of-brown-plants-tQF8FCNYNrk" target="_blank">Unsplash for image on about page.</a></li>
+      <li><a href="https://images.unsplash.com/photo-1506126613408-eca07ce68773" target="_blank">Unsplash for image on Calm Space page.</a></li>
+      <li><a href="https://www.pexels.com/photo/landscape-photograph-of-body-of-water-1001682/" target="_blank">Pexels Image on Tips page. </a></li>
+      <li><a href="https://images.unsplash.com/photo-1494173853739-c21f58b16055">Unsplash for image on Support Page</a></li>
+      <li><a href="https://images.unsplash.com/photo-1529333166437-7750a6dd5a70">Unsplash for image on Contact page.</a></li>
+      <li><a href="https://blog.testlodge.com/test-case-sources/">Testlodge for image on sources page, the page you are viewing right now.</a></li>
+    </ul>
+  </div>
+  <img src="sources.webp" alt="support">
+</section>
+
+<section id="contact" class="page">
+  <div class="text">
+    <h2>Contact</h2>
+    <p>
+      Feedback matters.
+      So does connection.
+      If you want any extra features or anything, you can do so in the form below.
+    </p>
+
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSdbUIselK_XRdih1YN0ND_7-TwThjcJmI_Gyfa-z_CZ23mlBQ/viewform?usp=publish-editor">Feedback Form</a>
+    <p>Email: kavya.sharma@greenhillsacademy.rw</p>
+  </div>
+  <img src="https://images.unsplash.com/photo-1529333166437-7750a6dd5a70" alt="contact">
+</section>
+
+</main>
+
+<footer>
+  Serenity Space. Helping students find calm.
+      <button onclick="showPage('source')">Sources</button>
+</footer>
+
+<script>
+function showPage(id) {
+  const pages = document.querySelectorAll('.page');
+  pages.forEach(p => p.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+}
+</script>
+
+</body>
+</html>
